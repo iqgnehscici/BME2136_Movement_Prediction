@@ -1,0 +1,9 @@
+Lead time (ms),Start (ms),End (ms),Pairs,Input,Features,Low-motion controls,Wrist-matched controls,Change,Model
+100,-600,-100,238,Wrist motion,48 bilateral motion features,0.809441424,0.517936586,-0.291504837,Logistic regression (C=0.01)
+100,-600,-100,238,All85,Beta and high gamma log RMS,0.669214745,0.603841537,-0.065373208,Logistic regression (C=0.01)
+100,-600,-100,238,Precentral6,Beta and high gamma log RMS,0.599922322,0.553597910,-0.046324412,Logistic regression (C=0.01)
+100,-600,-100,238,Postcentral5,Beta and high gamma log RMS,0.683620507,0.609402585,-0.074217922,Logistic regression (C=0.01)
+0,-500,0,245,Wrist motion,48 bilateral motion features,0.824106622,0.532528113,-0.291578509,Logistic regression (C=0.01)
+0,-500,0,245,All85,Beta and high gamma log RMS,0.708354852,0.639933361,-0.068421491,Logistic regression (C=0.01)
+0,-500,0,245,Precentral6,Beta and high gamma log RMS,0.636684715,0.559433569,-0.077251145,Logistic regression (C=0.01)
+0,-500,0,245,Postcentral5,Beta and high gamma log RMS,0.700791337,0.609995835,-0.090795502,Logistic regression (C=0.01)

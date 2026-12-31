@@ -1,0 +1,9 @@
+numpy>=2.0.2,<2.4
+pandas>=2.3,<3
+scipy>=1.13.1,<1.17
+scikit-learn>=1.6,<1.8
+threadpoolctl>=3.5,<4
+h5py>=3.14,<3.16
+matplotlib>=3.9,<3.11
+# Optional for fresh AAL labels with --atlas-dir: nibabel>=5.3
+# Optional acceleration for surface rendering with --mesh: numba
